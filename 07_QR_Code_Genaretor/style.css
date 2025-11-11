@@ -1,0 +1,80 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80") 
+                  no-repeat center center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      backdrop-filter: blur(4px);
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 60px;
+      border-radius: 20px;
+      text-align: center;
+      width: 550px;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+      backdrop-filter: blur(6px);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: #1e1e1e;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      color: #444;
+    }
+
+    input {
+      width: 100%;
+      padding: 18px;
+      border-radius: 10px;
+      border: 2px solid #ccc;
+      outline: none;
+      margin-bottom: 30px;
+      font-size: 1.2rem;
+    }
+
+    input:focus {
+      border-color: #5e3370;
+    }
+
+    button {
+      width: 100%;
+      padding: 18px;
+      border: none;
+      border-radius: 10px;
+      background: #5e3370;
+      color: white;
+      font-size: 1.3rem;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: 600;
+    }
+
+    button:hover {
+      background: #4b285c;
+      transform: scale(1.03);
+    }
+
+    #qrcode {
+      margin-top: 40px;
+    }
+
+    #downloadBtn {
+      margin-top: 25px;
+      display: none;
+      background: #4b285c;
+    }
